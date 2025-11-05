@@ -1,0 +1,5 @@
+{
+  "name": "Potential Well Plotter",
+  "description": "An interactive tool to visualize a finite potential well with a raised central floor. Adjust the well's length (l) and the potential barrier's height (V₀) to see how the potential energy V(x) changes with position x.",
+  "requestFramePermissions": []
+}
